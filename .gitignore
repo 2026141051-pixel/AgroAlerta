@@ -1,0 +1,29 @@
+# Compilados
+out/
+bin/
+build/
+target/
+dist/
+*.class
+
+# Bases de datos locales de Neodatis
+*.odb
+*.neodatis
+
+# Librerías (cada persona descarga el .jar, ver README)
+lib/*.jar
+
+# IDEs
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+nbproject/private/
+.vscode/
+
+# Sistema y registros
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*
