@@ -1,0 +1,14 @@
+# Eclipse
+.metadata/
+.recommenders/
+.settings/
+*.launch
+
+# Java compilado
+bin/
+*.class
+
+# Temporales
+*.log
+.DS_Store
+Thumbs.db
